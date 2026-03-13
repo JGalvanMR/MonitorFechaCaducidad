@@ -1,0 +1,54 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Windows.Forms;
+using System.Data.SqlClient;
+
+namespace MonitorFechaCaducidad
+{
+    public partial class FrmUbica : Form
+    {
+        SqlConnection thisConnecion = new SqlConnection(Utilerias.Class1.ConnectionString);
+        public string MFol = "", MProd = "", MTar = "", MNom= "", MExis = "";
+
+
+        public FrmUbica()
+        {
+            InitializeComponent();
+            string ruta = @"C:\SisGabWeb\fondo_formularios.jpg";
+            this.BackgroundImage = System.Drawing.Bitmap.FromFile(ruta);
+        }
+
+        private void FrmUbica_Load(object sender, EventArgs e)
+        {
+            LblProd.Text = MProd + " " + MNom;
+            LblRec.Text = "RECIBO: " + MFol + "  TARIMA: " + MTar;
+            LblCant.Text = MExis; 
+            string Cadena = "SELECT ClaveTarima, FechaMov, Posicion, Usuario FROM TB_DET_UBICACION WHERE Prod_Clave =  '" + MProd + "' AND Folio = '" + MFol + "' AND Tarima = '" + MTar  + "' ORDER BY FechaMov DESC";
+            DataSet ds = new DataSet();
+            DataTable Info = new DataTable();
+            SqlDataAdapter da = new SqlDataAdapter(Cadena, thisConnecion);
+            da.Fill(ds, "Info");
+            Info = ds.Tables["Info"];
+            DGDatos.DataSource = Info;
+            Formato();
+        }
+
+        private void Formato()
+        {
+            DGDatos.Columns[0].Width = 150;
+            DGDatos.Columns[1].Width = 150;
+            DGDatos.Columns[2].Width = 100;
+            DGDatos.Columns[3].Width = 100;
+            DGDatos.Columns[0].HeaderText = "CLAVE TARIMA";
+            DGDatos.Columns[1].HeaderText = "FECHA MOVIMIENTO";
+            DGDatos.Columns[2].HeaderText = "UBICACION";
+            DGDatos.Columns[3].HeaderText = "ACOMODO";
+            
+        }
+    }
+}

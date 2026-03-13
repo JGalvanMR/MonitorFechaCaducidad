@@ -1,0 +1,244 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{0A226123-959E-4D57-A21F-AA14F776C035}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>MonitorFechaCaducidad</RootNamespace>
+    <AssemblyName>MonitorFechaCaducidad</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <TargetFrameworkProfile>Client</TargetFrameworkProfile>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>LogoMrlucky.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Accessibility">
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="Utilerias">
+      <HintPath>C:\SISGABWEB\Utilerias.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Auth.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Auth.Designer.cs">
+      <DependentUpon>Auth.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DataGGridViewCheckBoxColumn.cs" />
+    <Compile Include="FrmConsDetpresplit.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmConsDetpresplit.Designer.cs">
+      <DependentUpon>FrmConsDetpresplit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmConsDet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmConsDet.Designer.cs">
+      <DependentUpon>FrmConsDet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmInvProd.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmInvProd.Designer.cs">
+      <DependentUpon>FrmInvProd.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmLocaliza.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmLocaliza.Designer.cs">
+      <DependentUpon>FrmLocaliza.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmMapaUbica.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmMapaUbica.Designer.cs">
+      <DependentUpon>FrmMapaUbica.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmMensaje.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmMensaje.Designer.cs">
+      <DependentUpon>FrmMensaje.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmUbica.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmUbica.Designer.cs">
+      <DependentUpon>FrmUbica.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmUbicaManual.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmUbicaManual.Designer.cs">
+      <DependentUpon>FrmUbicaManual.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PreAutorizarFolios.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PreAutorizarFolios.Designer.cs">
+      <DependentUpon>PreAutorizarFolios.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Auth.resx">
+      <DependentUpon>Auth.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmConsDetpresplit.resx">
+      <DependentUpon>FrmConsDetpresplit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmConsDet.resx">
+      <DependentUpon>FrmConsDet.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmInvProd.resx">
+      <DependentUpon>FrmInvProd.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmLocaliza.resx">
+      <DependentUpon>FrmLocaliza.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmMapaUbica.resx">
+      <DependentUpon>FrmMapaUbica.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmMensaje.resx">
+      <DependentUpon>FrmMensaje.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmUbica.resx">
+      <DependentUpon>FrmUbica.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmUbicaManual.resx">
+      <DependentUpon>FrmUbicaManual.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PreAutorizarFolios.resx">
+      <DependentUpon>PreAutorizarFolios.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Degradado.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\BtnCancel.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="Microsoft.Office.Interop.Excel">
+      <Guid>{00020813-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>6</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="VBIDE">
+      <Guid>{0002E157-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>5</VersionMajor>
+      <VersionMinor>3</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\BtnCancelar.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ExcelMini.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ARW02DN.ICO" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ARW02UP.ICO" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ARW03DN.ICO" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ARW03UP.ICO" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="LogoMrlucky.ico" />
+    <None Include="Resources\exito.png" />
+    <None Include="Resources\cerrar.png" />
+    <None Include="Resources\BtnSave.png" />
+    <None Include="Resources\Buscar.png" />
+    <None Include="Resources\aplicar1.jpg" />
+    <None Include="Resources\ubicacion.jpg" />
+    <None Include="Resources\actualizar.png" />
+    <None Include="Resources\actualizar mini.png" />
+    <None Include="Resources\logo.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
